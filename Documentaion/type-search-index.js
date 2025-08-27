@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"tree","l":"RedBlackTree"},{"p":"tree","l":"RedBlackTree1"},{"p":"<Unnamed>","l":"RedBlackTree1Test"},{"p":"tree","l":"RedBlackTreeKernel"},{"p":"tree","l":"RedBlackTreeSecondary"}];updateSearchResults();
